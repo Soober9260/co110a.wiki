@@ -37,3 +37,25 @@ CHIP Register {
     Bit(in=in[15],load=load,out=out[15]);
 }
 ```
+![](https://cdn.discordapp.com/attachments/805082705393614858/930919324376506418/unknown.png)
+# RAM8
+```
+CHIP RAM8 {
+    IN in[16], load, address[3];
+    OUT out[16];
+
+    PARTS:
+    // Put your code here:
+    DMux8Way(in=load,sel=address,a=DM0,b=DM1,c=DM2,d=DM3,e=DM4,f=DM5,g=DM6,h=DM7);
+    Register(in=in,load=DM0,out=r0);
+    Register(in=in,load=DM1,out=r1);
+    Register(in=in,load=DM2,out=r2);
+    Register(in=in,load=DM3,out=r3);
+    Register(in=in,load=DM4,out=r4);
+    Register(in=in,load=DM5,out=r5);
+    Register(in=in,load=DM6,out=r6);
+    Register(in=in,load=DM7,out=r7);
+    Mux8Way16(a=r0,b=r1,c=r2,d=r3,e=r4,f=r5,g=r6,h=r7,sel=address,out=out);
+}
+```
+![](https://cdn.discordapp.com/attachments/805082705393614858/930931797439688764/unknown.png)
