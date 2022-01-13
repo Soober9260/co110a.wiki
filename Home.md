@@ -8,7 +8,7 @@
 * [week7](https://github.com/Soober9260/co110a/wiki/week7)
 * [week8](https://github.com/Soober9260/co110a/wiki/week8)
 * [week9](https://github.com/Soober9260/co110a/wiki/week9)
-#補充教材學習報告
+# 補充教材學習報告
 
 # 平時小作業
 [ALU等式證明](https://github.com/Soober9260/co110a/wiki/ALU%E8%AD%89%E6%98%8E)
