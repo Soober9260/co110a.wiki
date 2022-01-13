@@ -1,3 +1,4 @@
+# nand2tetris
 * [week1](https://github.com/Soober9260/co110a/wiki/week1)
 * [week2](https://github.com/Soober9260/co110a/wiki/week2)
 * [week3](https://github.com/Soober9260/co110a/wiki/week3)
@@ -7,3 +8,4 @@
 * [week7](https://github.com/Soober9260/co110a/wiki/week7)
 * [week8](https://github.com/Soober9260/co110a/wiki/week8)
 * [week9](https://github.com/Soober9260/co110a/wiki/week9)
+# 平時小作業
